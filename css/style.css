@@ -1,0 +1,37 @@
+/* --- Couleurs Générales --- */
+body {
+    background-color: #f8f9fa; /* Fond blanc cassé doux */
+    color: #333333;            /* Texte gris foncé */
+}
+
+/* --- Boutons épurés et discrets --- */
+.btn-primary {
+    background-color: #2b3a42; /* Bleu ardoise/anthracite très sobre */
+    border-color: #2b3a42;
+}
+.btn-primary:hover {
+    background-color: #1a252c;
+    border-color: #1a252c;
+}
+.btn-outline-primary {
+    color: #2b3a42;
+    border-color: #2b3a42;
+}
+.btn-outline-primary:hover {
+    background-color: #2b3a42;
+    color: #ffffff;
+}
+
+/* --- Effet d'animation doux sur les cartes au survol --- */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-4px); /* Soulève légèrement la carte */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* --- Badges de catégories atténués --- */
+.bg-primary { background-color: #4a5a65 !important; }
+.bg-success { background-color: #6e7e75 !important; }
+.bg-warning { background-color: #d1b48c !important; color: #333333 !important; }
